@@ -1,1 +1,0 @@
-This page is used to archive the meeting minutes for the public technical steering committee meetings (see the [GOVERNANCE](https://github.com/carbynestack/governance/blob/master/GOVERNANCE.md) file for details.
